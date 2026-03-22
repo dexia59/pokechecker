@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokémon Yellow | Checklist</title>
+    <style>
+      /* ALL CSS GOES HERE NOW TO FORCE THE ROWS */
+      body {
+        margin: 0;
+        padding: 20px;
+        font-family: sans-serif;
+        background: #2d1b4d; /* Solid purple background for testing */
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .main-container {
+        width: 95%;
+        max-width: 900px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .location-group-header {
+        width: 100%;
+        margin: 20px 0 10px 0;
+        font-size: 1.5rem;
+        border-bottom: 2px solid #a855f7;
+      }
+
+      /* THIS IS THE CRITICAL ROW MAKER */
+      .poke-grid-row {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        gap: 15px !important;
+        width: 100% !important;
+        padding: 10px 0 !important;
+      }
+
+      .poke-card {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 12px;
+        width: 110px;
+        padding: 10px;
+        box-sizing: border-box;
+      }
+
+      .poke-sprite {
+        width: 64px;
+        height: 64px;
+        image-rendering: pixelated;
+      }
+
+      .poke-name {
+        font-size: 0.75rem;
+        text-align: center;
+        margin-top: 5px;
+        font-weight: bold;
+      }
+      /* --- THE TOGGLE BUTTON --- */
+      .controls {
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+      }
+
+      #toggle-view {
+        background: rgba(168, 85, 247, 0.3);
+        border: 1px solid #a855f7;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-family: "Lexend", sans-serif;
+        transition: 0.3s;
+      }
+
+      #toggle-view:hover {
+        background: #a855f7;
+        box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
+      }
+
+      /* --- THE DISAPPEARING LOGIC --- */
+      /* When the list is in "Hide Caught" mode, hide any card that has a checked box */
+      #pokemon-list.hide-caught .poke-card:has(input:checked) {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="main-title">Pokémon Yellow Version</h1>
+    <div class="controls">
+      <button id="toggle-view" onclick="toggleVisibility()">Show All</button>
+    </div>
+
+    <div class="main-container">
+      <div id="pokemon-list" class="hide-caught"></div>
+    </div>
+    <script>
+      const currentGame = "yellow";
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

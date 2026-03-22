@@ -1,0 +1,94 @@
+/* Styles the "Generation 1" titles */
+.generation h2 {
+  /* Simple spacing */
+  margin-top: 20px; /* Space above the header */
+  margin-bottom: 5px; /* This is the space between the text and the logos */
+  padding: 10px 15px;
+
+  /* Clean look */
+  letter-spacing: 1px;
+}
+
+/* This ensures the grid stays neat under each title */
+.game-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px; /* Small gap between the rows */
+}
+
+.game-card img {
+  /* This forces the width and height to be exactly what you want */
+  width: 200px;
+  height: 150px;
+
+  /* This is the "magic" line: it prevents the logo from looking 
+       squished or stretched by cropping it neatly to fit the box */
+  object-fit: contain;
+
+  border-radius: 10px;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.main-container {
+  max-width: 900px;
+  margin: 40px auto; /* Adds a gap at the top and bottom */
+  padding: 30px;
+  color: #ffffff;
+
+  /* The "Glass" effect: White at 10% opacity */
+  background: rgba(255, 255, 255, 0.1);
+
+  /* This line blurs the purple gradient behind the box */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px); /* Makes it work on Safari/iphones */
+
+  /* Adds a very thin, subtle white border to define the edges */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  /* Rounds the corners for a softer, modern look */
+  border-radius: 20px;
+
+  /* Makes the box "float" with a soft shadow */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+
+  /* Ensures the container grows with your list of games */
+  min-height: 80vh;
+}
+
+.main-title {
+  text-align: center;
+  margin-top: 60px; /* Adds space from the very top of the screen */
+  margin-bottom: 20px; /* Adds a small gap before the glass box starts */
+
+  font-size: 3rem; /* Makes it nice and big */
+  color: #ffffff;
+
+  /* Subtle shadow to make the white text pop against the purple */
+  text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.main-container {
+  /* Reduce the top margin here since the title already has a bottom margin */
+  margin: 0 auto 60px auto;
+
+  /* Your existing glass styles... */
+  max-width: 900px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+}
+
+body {
+  background: linear-gradient(45deg, #2c1654 0%, #a166ab 100%);
+  margin: 0;
+  padding: 0;
+  font-family: "Lexend", sans-serif;
+}

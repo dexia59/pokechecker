@@ -1,0 +1,1627 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "locations": {
+      "red": ["Pallet Town"],
+      "blue": ["Pallet Town"],
+      "yellow": ["Cerulean City"]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "locations": {
+      "red": ["Pallet Town"],
+      "blue": ["Pallet Town"],
+      "yellow": ["Route 24"]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "locations": {
+      "red": ["Pallet Town"],
+      "blue": ["Pallet Town"],
+      "yellow": ["Vermilion City"]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "locations": {
+      "red": ["Viridian Forest", "Route 25"],
+      "blue": ["Viridian Forest", "Route 2", "Route 24", "Route 25"],
+      "yellow": ["Viridian Forest"]
+    }
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "locations": {
+      "red": ["Viridian Forest", "Route 24", "Route 25"],
+      "blue": ["Viridian Forest", "Route 24", "Route 25"],
+      "yellow": ["Viridian Forest"]
+    }
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "locations": {
+      "red": ["Viridian Forest", "Route 2", "Route 24", "Route 25"],
+      "blue": ["Viridian Forest", "Route 25"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 14,
+    "name": "Kakuna",
+    "locations": {
+      "red": ["Viridian Forest", "Route 24", "Route 25"],
+      "blue": ["Viridian Forest", "Route 24", "Route 25"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 15,
+    "name": "Beedrill",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 16,
+    "name": "Pidgey",
+    "locations": {
+      "red": [
+        "Route 1",
+        "Route 2",
+        "Route 3",
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 8",
+        "Route 12",
+        "Route 13",
+        "Route 14",
+        "Route 15",
+        "Route 21",
+        "Route 24",
+        "Route 25"
+      ],
+      "blue": [
+        "Route 1",
+        "Route 2",
+        "Route 3",
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 8",
+        "Route 12",
+        "Route 13",
+        "Route 14",
+        "Route 15",
+        "Route 21",
+        "Route 24",
+        "Route 25"
+      ],
+      "yellow": [
+        "Route 1",
+        "Route 2",
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 8",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 21",
+        "Route 24",
+        "Route 25",
+        "Viridian Forest"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "name": "Pidgeotto",
+    "locations": {
+      "red": ["Route 14", "Route 15", "Route 21"],
+      "blue": ["Route 14", "Route 15", "Route 21"],
+      "yellow": [
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 8",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 14",
+        "Route 15",
+        "Route 21",
+        "Route 24",
+        "Route 25",
+        "Viridian Forest"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "name": "Pidgeot",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "locations": {
+      "red": [
+        "Route 1",
+        "Route 2",
+        "Route 4",
+        "Route 9",
+        "Route 16",
+        "Route 21",
+        "Route 22"
+      ],
+      "blue": [
+        "Route 1",
+        "Route 2",
+        "Route 4",
+        "Route 9",
+        "Route 16",
+        "Route 21",
+        "Route 22"
+      ],
+      "yellow": [
+        "Route 1",
+        "Route 2",
+        "Route 3",
+        "Route 4",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 18",
+        "Route 21",
+        "Route 22",
+        "Pokémon Mansion"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "name": "Raticate",
+    "locations": {
+      "red": [
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 17",
+        "Route 18",
+        "Route 21",
+        "Pokémon Mansion"
+      ],
+      "blue": [
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 17",
+        "Route 18",
+        "Route 21",
+        "Pokémon Mansion"
+      ],
+      "yellow": [
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 17",
+        "Route 18",
+        "Route 21",
+        "Pokémon Mansion"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "name": "Spearow",
+    "locations": {
+      "red": [
+        "Route 3",
+        "Route 4",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 17",
+        "Route 18",
+        "Route 22",
+        "Route 23"
+      ],
+      "blue": [
+        "Route 3",
+        "Route 4",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 17",
+        "Route 18",
+        "Route 22",
+        "Route 23"
+      ],
+      "yellow": [
+        "Route 3",
+        "Route 4",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 16",
+        "Route 18",
+        "Route 22",
+        "Route 23"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "name": "Fearow",
+    "locations": {
+      "red": ["Route 17", "Route 18", "Route 23"],
+      "blue": ["Route 17", "Route 18", "Route 23"],
+      "yellow": ["Route 9", "Route 16", "Route 17", "Route 18", "Route 23"]
+    }
+  },
+  {
+    "id": 23,
+    "name": "Ekans",
+    "locations": {
+      "red": [
+        "Route 4",
+        "Route 8",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 23"
+      ],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 24,
+    "name": "Arbok",
+    "locations": {
+      "red": ["Route 23", "Cerulean Cave"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 25,
+    "name": "Pikachu",
+    "locations": {
+      "red": ["Viridian Forest", "Power Plant"],
+      "blue": ["Viridian Forest", "Power Plant"],
+      "yellow": ["Pallet Town"]
+    }
+  },
+  {
+    "id": 26,
+    "name": "Raichu",
+    "locations": {
+      "red": ["Power Plant", "Cerulean Cave"],
+      "blue": ["Power Plant", "Cerulean Cave"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 27,
+    "name": "Sandshrew",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": [
+        "Route 4",
+        "Route 8",
+        "Route 9",
+        "Route 10",
+        "Route 11",
+        "Route 23"
+      ],
+      "yellow": ["Route 3", "Route 4", "Mt. Moon"]
+    }
+  },
+  {
+    "id": 28,
+    "name": "Sandslash",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Route 23", "Cerulean Cave"],
+      "yellow": ["Route 23", "Victory Road", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 29,
+    "name": "Nidoran♀",
+    "locations": {
+      "red": ["Route 22", "Safari Zone"],
+      "blue": ["Route 22", "Safari Zone"],
+      "yellow": ["Route 2", "Route 9", "Route 10", "Route 22", "Safari Zone"]
+    }
+  },
+  {
+    "id": 30,
+    "name": "Nidorina",
+    "locations": {
+      "red": ["Safari Zone", "Route 11"],
+      "blue": ["Safari Zone", "Route 11"],
+      "yellow": ["Route 9", "Route 10", "Safari Zone"]
+    }
+  },
+  {
+    "id": 31,
+    "name": "Nidoqueen",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 32,
+    "name": "Nidoran♂",
+    "locations": {
+      "red": ["Route 22", "Safari Zone"],
+      "blue": ["Route 22", "Safari Zone"],
+      "yellow": ["Route 2", "Route 9", "Route 10", "Route 22", "Safari Zone"]
+    }
+  },
+  {
+    "id": 33,
+    "name": "Nidorino",
+    "locations": {
+      "red": ["Safari Zone", "Route 11"],
+      "blue": ["Safari Zone", "Route 11"],
+      "yellow": ["Route 9", "Route 10", "Safari Zone"]
+    }
+  },
+  {
+    "id": 34,
+    "name": "Nidoking",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 35,
+    "name": "Clefairy",
+    "locations": {
+      "red": ["Mt. Moon"],
+      "blue": ["Mt. Moon"],
+      "yellow": ["Mt. Moon"]
+    }
+  },
+  {
+    "id": 36,
+    "name": "Clefable",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 37,
+    "name": "Vulpix",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Route 7", "Route 8", "Pokémon Mansion"],
+      "yellow": ["Pokémon Mansion"]
+    }
+  },
+  {
+    "id": 38,
+    "name": "Ninetales",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 39,
+    "name": "Jigglypuff",
+    "locations": {
+      "red": ["Route 3"],
+      "blue": ["Route 3"],
+      "yellow": ["Route 5", "Route 6", "Route 7", "Route 8"]
+    }
+  },
+  {
+    "id": 40,
+    "name": "Wigglytuff",
+    "locations": {
+      "red": ["Cerulean Cave"],
+      "blue": ["Cerulean Cave"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 41,
+    "name": "Zubat",
+    "locations": {
+      "red": ["Mt. Moon", "Rock Tunnel", "Seafoam Islands", "Victory Road"],
+      "blue": ["Mt. Moon", "Rock Tunnel", "Seafoam Islands", "Victory Road"],
+      "yellow": ["Mt. Moon", "Rock Tunnel", "Seafoam Islands", "Victory Road"]
+    }
+  },
+  {
+    "id": 42,
+    "name": "Golbat",
+    "locations": {
+      "red": ["Seafoam Islands", "Victory Road", "Cerulean Cave"],
+      "blue": ["Seafoam Islands", "Victory Road", "Cerulean Cave"],
+      "yellow": ["Seafoam Islands", "Victory Road", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 43,
+    "name": "Oddish",
+    "locations": {
+      "red": [
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 12",
+        "Route 13",
+        "Route 14",
+        "Route 15",
+        "Route 24",
+        "Route 25"
+      ],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 44,
+    "name": "Gloom",
+    "locations": {
+      "red": ["Route 12", "Route 13", "Route 14", "Route 15"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 45,
+    "name": "Vileplume",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 46,
+    "name": "Paras",
+    "locations": {
+      "red": ["Mt. Moon", "Safari Zone"],
+      "blue": ["Mt. Moon", "Safari Zone"],
+      "yellow": ["Mt. Moon", "Safari Zone"]
+    }
+  },
+  {
+    "id": 47,
+    "name": "Parasect",
+    "locations": {
+      "red": ["Safari Zone", "Cerulean Cave"],
+      "blue": ["Safari Zone", "Cerulean Cave"],
+      "yellow": ["Safari Zone", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 48,
+    "name": "Venonat",
+    "locations": {
+      "red": ["Route 12", "Route 13", "Route 14", "Route 15", "Safari Zone"],
+      "blue": ["Route 12", "Route 13", "Route 14", "Route 15", "Safari Zone"],
+      "yellow": ["Route 14", "Route 15", "Safari Zone"]
+    }
+  },
+  {
+    "id": 49,
+    "name": "Venomoth",
+    "locations": {
+      "red": ["Victory Road", "Cerulean Cave", "Safari Zone"],
+      "blue": ["Victory Road", "Cerulean Cave", "Safari Zone"],
+      "yellow": ["Victory Road", "Cerulean Cave", "Safari Zone"]
+    }
+  },
+  {
+    "id": 50,
+    "name": "Diglett",
+    "locations": {
+      "red": ["Diglett's Cave"],
+      "blue": ["Diglett's Cave"],
+      "yellow": ["Diglett's Cave"]
+    }
+  },
+  {
+    "id": 51,
+    "name": "Dugtrio",
+    "locations": {
+      "red": ["Diglett's Cave"],
+      "blue": ["Diglett's Cave"],
+      "yellow": ["Diglett's Cave"]
+    }
+  },
+  {
+    "id": 52,
+    "name": "Meowth",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Route 5", "Route 6", "Route 7", "Route 8"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 53,
+    "name": "Persian",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Evolution"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 54,
+    "name": "Psyduck",
+    "locations": {
+      "red": ["Safari Zone", "Route 6", "Route 24", "Cerulean City"],
+      "blue": ["Safari Zone", "Route 6", "Route 24", "Cerulean City"],
+      "yellow": ["Route 6", "Safari Zone"]
+    }
+  },
+  {
+    "id": 55,
+    "name": "Golduck",
+    "locations": {
+      "red": ["Seafoam Islands", "Cerulean Cave"],
+      "blue": ["Seafoam Islands", "Cerulean Cave"],
+      "yellow": ["Route 6", "Safari Zone"]
+    }
+  },
+  {
+    "id": 56,
+    "name": "Mankey",
+    "locations": {
+      "red": ["Route 5", "Route 6", "Route 7", "Route 8"],
+      "blue": ["Trade Required"],
+      "yellow": ["Route 3", "Route 4", "Route 22"]
+    }
+  },
+  {
+    "id": 57,
+    "name": "Primeape",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Trade Required"],
+      "yellow": ["Route 23"]
+    }
+  },
+  {
+    "id": 58,
+    "name": "Growlithe",
+    "locations": {
+      "red": ["Route 7", "Route 8", "Pokémon Mansion"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 59,
+    "name": "Arcanine",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 60,
+    "name": "Poliwag",
+    "locations": {
+      "red": [
+        "Route 6",
+        "Route 10",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21",
+        "Vermilion City",
+        "Safari Zone"
+      ],
+      "blue": [
+        "Route 6",
+        "Route 10",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21",
+        "Vermilion City",
+        "Safari Zone"
+      ],
+      "yellow": [
+        "Route 6",
+        "Route 22",
+        "Route 23",
+        "Viridian City",
+        "Safari Zone"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "name": "Poliwhirl",
+    "locations": {
+      "red": ["Route 10", "Safari Zone"],
+      "blue": ["Route 10", "Safari Zone"],
+      "yellow": ["Route 23"]
+    }
+  },
+  {
+    "id": 62,
+    "name": "Poliwrath",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 63,
+    "name": "Abra",
+    "locations": {
+      "red": ["Route 24", "Route 25"],
+      "blue": ["Route 24", "Route 25"],
+      "yellow": ["Route 5", "Route 6", "Route 7", "Route 8"]
+    }
+  },
+  {
+    "id": 64,
+    "name": "Kadabra",
+    "locations": {
+      "red": ["Cerulean Cave"],
+      "blue": ["Cerulean Cave"],
+      "yellow": ["Route 8", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 65,
+    "name": "Alakazam",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 66,
+    "name": "Machop",
+    "locations": {
+      "red": ["Rock Tunnel", "Victory Road"],
+      "blue": ["Rock Tunnel", "Victory Road"],
+      "yellow": ["Rock Tunnel", "Victory Road"]
+    }
+  },
+  {
+    "id": 67,
+    "name": "Machoke",
+    "locations": {
+      "red": ["Victory Road"],
+      "blue": ["Victory Road"],
+      "yellow": ["Victory Road"]
+    }
+  },
+  {
+    "id": 68,
+    "name": "Machamp",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 69,
+    "name": "Bellsprout",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": [
+        "Route 5",
+        "Route 6",
+        "Route 7",
+        "Route 12",
+        "Route 13",
+        "Route 14",
+        "Route 15",
+        "Route 24",
+        "Route 25"
+      ],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 70,
+    "name": "Weepinbell",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Route 12", "Route 13", "Route 14", "Route 15"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 71,
+    "name": "Victreebel",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Evolution"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 72,
+    "name": "Tentacool",
+    "locations": {
+      "red": [
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21"
+      ],
+      "blue": [
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21"
+      ],
+      "yellow": ["Route 19", "Route 20", "Route 21"]
+    }
+  },
+  {
+    "id": 73,
+    "name": "Tentacruel",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Route 19", "Route 20", "Route 21"]
+    }
+  },
+  {
+    "id": 74,
+    "name": "Geodude",
+    "locations": {
+      "red": ["Mt. Moon", "Rock Tunnel", "Victory Road"],
+      "blue": ["Mt. Moon", "Rock Tunnel", "Victory Road"],
+      "yellow": ["Mt. Moon", "Rock Tunnel", "Victory Road"]
+    }
+  },
+  {
+    "id": 75,
+    "name": "Graveler",
+    "locations": {
+      "red": ["Victory Road"],
+      "blue": ["Victory Road"],
+      "yellow": ["Rock Tunnel", "Victory Road"]
+    }
+  },
+  {
+    "id": 76,
+    "name": "Golem",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 77,
+    "name": "Ponyta",
+    "locations": {
+      "red": ["Pokémon Mansion"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Route 17", "Pokémon Mansion"]
+    }
+  },
+  {
+    "id": 78,
+    "name": "Rapidash",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Route 17", "Pokémon Mansion"]
+    }
+  },
+  {
+    "id": 79,
+    "name": "Slowpoke",
+    "locations": {
+      "red": ["Safari Zone", "Route 10", "Seafoam Islands"],
+      "blue": ["Safari Zone", "Route 10", "Seafoam Islands"],
+      "yellow": ["Route 12", "Route 13", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 80,
+    "name": "Slowbro",
+    "locations": {
+      "red": ["Route 23", "Seafoam Islands", "Cerulean Cave"],
+      "blue": ["Route 23", "Seafoam Islands", "Cerulean Cave"],
+      "yellow": ["Route 12", "Route 13", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 81,
+    "name": "Magnemite",
+    "locations": {
+      "red": ["Power Plant"],
+      "blue": ["Power Plant"],
+      "yellow": ["Power Plant"]
+    }
+  },
+  {
+    "id": 82,
+    "name": "Magneton",
+    "locations": {
+      "red": ["Power Plant", "Cerulean Cave"],
+      "blue": ["Power Plant", "Cerulean Cave"],
+      "yellow": ["Power Plant", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 83,
+    "name": "Farfetch'd",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Route 12", "Route 13"]
+    }
+  },
+  {
+    "id": 84,
+    "name": "Doduo",
+    "locations": {
+      "red": ["Route 16", "Route 17", "Route 18", "Safari Zone"],
+      "blue": ["Route 16", "Route 17", "Route 18", "Safari Zone"],
+      "yellow": ["Route 16", "Route 17", "Route 18", "Safari Zone"]
+    }
+  },
+  {
+    "id": 85,
+    "name": "Dodrio",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Route 17", "Route 18", "Safari Zone", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 86,
+    "name": "Seel",
+    "locations": {
+      "red": ["Seafoam Islands"],
+      "blue": ["Seafoam Islands"],
+      "yellow": ["Seafoam Islands"]
+    }
+  },
+  {
+    "id": 87,
+    "name": "Dewgong",
+    "locations": {
+      "red": ["Seafoam Islands"],
+      "blue": ["Seafoam Islands"],
+      "yellow": ["Seafoam Islands"]
+    }
+  },
+  {
+    "id": 88,
+    "name": "Grimer",
+    "locations": {
+      "red": ["Pokémon Mansion"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Pokémon Mansion"]
+    }
+  },
+  {
+    "id": 89,
+    "name": "Muk",
+    "locations": {
+      "red": ["Pokémon Mansion"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Pokémon Mansion"]
+    }
+  },
+  {
+    "id": 90,
+    "name": "Shellder",
+    "locations": {
+      "red": ["Route 6", "Route 11", "Route 17", "Route 18", "Vermilion City"],
+      "blue": ["Route 6", "Route 11", "Route 17", "Route 18", "Vermilion City"],
+      "yellow": ["Route 17", "Route 18", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 91,
+    "name": "Cloyster",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 92,
+    "name": "Gastly",
+    "locations": {
+      "red": ["Pokémon Tower"],
+      "blue": ["Pokémon Tower"],
+      "yellow": ["Pokémon Tower"]
+    }
+  },
+  {
+    "id": 93,
+    "name": "Haunter",
+    "locations": {
+      "red": ["Pokémon Tower"],
+      "blue": ["Pokémon Tower"],
+      "yellow": ["Pokémon Tower"]
+    }
+  },
+  {
+    "id": 94,
+    "name": "Gengar",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 95,
+    "name": "Onix",
+    "locations": {
+      "red": ["Rock Tunnel", "Victory Road"],
+      "blue": ["Rock Tunnel", "Victory Road"],
+      "yellow": ["Rock Tunnel", "Victory Road"]
+    }
+  },
+  {
+    "id": 96,
+    "name": "Drowzee",
+    "locations": {
+      "red": ["Route 11"],
+      "blue": ["Route 11"],
+      "yellow": ["Route 11"]
+    }
+  },
+  {
+    "id": 97,
+    "name": "Hypno",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Cerulean Cave"]
+    }
+  },
+  {
+    "id": 98,
+    "name": "Krabby",
+    "locations": {
+      "red": [
+        "Route 6",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Safari Zone"
+      ],
+      "blue": [
+        "Route 6",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Safari Zone"
+      ],
+      "yellow": ["Route 10", "Route 24", "Route 25", "Safari Zone"]
+    }
+  },
+  {
+    "id": 99,
+    "name": "Kingler",
+    "locations": {
+      "red": ["Seafoam Islands", "Cerulean Cave"],
+      "blue": ["Seafoam Islands", "Cerulean Cave"],
+      "yellow": ["Route 10", "Route 25", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 100,
+    "name": "Voltorb",
+    "locations": {
+      "red": ["Route 10", "Power Plant"],
+      "blue": ["Route 10", "Power Plant"],
+      "yellow": ["Power Plant"]
+    }
+  },
+  {
+    "id": 101,
+    "name": "Electrode",
+    "locations": {
+      "red": ["Power Plant", "Cerulean Cave"],
+      "blue": ["Power Plant", "Cerulean Cave"],
+      "yellow": ["Power Plant", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 102,
+    "name": "Exeggcute",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 103,
+    "name": "Exeggutor",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 104,
+    "name": "Cubone",
+    "locations": {
+      "red": ["Pokémon Tower"],
+      "blue": ["Pokémon Tower"],
+      "yellow": ["Pokémon Tower", "Safari Zone"]
+    }
+  },
+  {
+    "id": 105,
+    "name": "Marowak",
+    "locations": {
+      "red": ["Victory Road", "Cerulean Cave"],
+      "blue": ["Victory Road", "Cerulean Cave"],
+      "yellow": ["Victory Road", "Cerulean Cave", "Safari Zone"]
+    }
+  },
+  {
+    "id": 106,
+    "name": "Hitmonlee",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 107,
+    "name": "Hitmonchan",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 108,
+    "name": "Lickitung",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Cerulean Cave"]
+    }
+  },
+  {
+    "id": 109,
+    "name": "Koffing",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 110,
+    "name": "Weezing",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 111,
+    "name": "Rhyhorn",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone", "Rock Tunnel"]
+    }
+  },
+  {
+    "id": 112,
+    "name": "Rhydon",
+    "locations": {
+      "red": ["Cerulean Cave"],
+      "blue": ["Cerulean Cave"],
+      "yellow": ["Cerulean Cave"]
+    }
+  },
+  {
+    "id": 113,
+    "name": "Chansey",
+    "locations": {
+      "red": ["Safari Zone", "Cerulean Cave"],
+      "blue": ["Safari Zone", "Cerulean Cave"],
+      "yellow": ["Safari Zone", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 114,
+    "name": "Tangela",
+    "locations": {
+      "red": ["Route 21"],
+      "blue": ["Route 21"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 115,
+    "name": "Kangaskhan",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 116,
+    "name": "Horsea",
+    "locations": {
+      "red": ["Route 19", "Route 20", "Route 21", "Seafoam Islands"],
+      "blue": ["Route 19", "Route 20", "Route 21", "Seafoam Islands"],
+      "yellow": ["Route 10", "Route 11", "Route 12", "Route 13"]
+    }
+  },
+  {
+    "id": 117,
+    "name": "Seadra",
+    "locations": {
+      "red": ["Seafoam Islands", "Cerulean Cave"],
+      "blue": ["Seafoam Islands", "Cerulean Cave"],
+      "yellow": ["Route 10", "Route 11", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 118,
+    "name": "Goldeen",
+    "locations": {
+      "red": [
+        "Route 6",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21",
+        "Safari Zone"
+      ],
+      "blue": [
+        "Route 6",
+        "Route 11",
+        "Route 12",
+        "Route 13",
+        "Route 17",
+        "Route 18",
+        "Route 19",
+        "Route 20",
+        "Route 21",
+        "Safari Zone"
+      ],
+      "yellow": ["Route 24", "Route 25", "Safari Zone"]
+    }
+  },
+  {
+    "id": 119,
+    "name": "Seaking",
+    "locations": {
+      "red": ["Route 23", "Cerulean Cave", "Safari Zone"],
+      "blue": ["Route 23", "Cerulean Cave", "Safari Zone"],
+      "yellow": ["Route 24", "Safari Zone"]
+    }
+  },
+  {
+    "id": 120,
+    "name": "Staryu",
+    "locations": {
+      "red": ["Route 19", "Route 20", "Route 21", "Seafoam Islands"],
+      "blue": ["Route 19", "Route 20", "Route 21", "Seafoam Islands"],
+      "yellow": ["Seafoam Islands"]
+    }
+  },
+  {
+    "id": 121,
+    "name": "Starmie",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Seafoam Islands"]
+    }
+  },
+  {
+    "id": 122,
+    "name": "Mr. Mime",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 123,
+    "name": "Scyther",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Trade Required"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 124,
+    "name": "Jynx",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required", "Seafoam Islands"]
+    }
+  },
+  {
+    "id": 125,
+    "name": "Electabuzz",
+    "locations": {
+      "red": ["Power Plant"],
+      "blue": ["Trade Required"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 126,
+    "name": "Magmar",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Pokémon Mansion"],
+      "yellow": ["Trade Required"]
+    }
+  },
+  {
+    "id": 127,
+    "name": "Pinsir",
+    "locations": {
+      "red": ["Trade Required"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 128,
+    "name": "Tauros",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 129,
+    "name": "Magikarp",
+    "locations": {
+      "red": ["All Waters"],
+      "blue": ["All Waters"],
+      "yellow": ["All Waters"]
+    }
+  },
+  {
+    "id": 130,
+    "name": "Gyarados",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 131,
+    "name": "Lapras",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 132,
+    "name": "Ditto",
+    "locations": {
+      "red": ["Route 13", "Route 14", "Route 15", "Route 23", "Cerulean Cave"],
+      "blue": ["Route 13", "Route 14", "Route 15", "Route 23", "Cerulean Cave"],
+      "yellow": ["Pokémon Mansion", "Cerulean Cave"]
+    }
+  },
+  {
+    "id": 133,
+    "name": "Eevee",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 134,
+    "name": "Vaporeon",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 135,
+    "name": "Jolteon",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 136,
+    "name": "Flareon",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 137,
+    "name": "Porygon",
+    "locations": {
+      "red": ["Celadon City"],
+      "blue": ["Celadon City"],
+      "yellow": ["Celadon City"]
+    }
+  },
+  {
+    "id": 138,
+    "name": "Omanyte",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 139,
+    "name": "Omastar",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 140,
+    "name": "Kabuto",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 141,
+    "name": "Kabutops",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 142,
+    "name": "Aerodactyl",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  },
+  {
+    "id": 143,
+    "name": "Snorlax",
+    "locations": {
+      "red": ["Route 12", "Route 16"],
+      "blue": ["Route 12", "Route 16"],
+      "yellow": ["Route 12", "Route 16"]
+    }
+  },
+  {
+    "id": 144,
+    "name": "Articuno",
+    "locations": {
+      "red": ["Seafoam Islands"],
+      "blue": ["Seafoam Islands"],
+      "yellow": ["Seafoam Islands"]
+    }
+  },
+  {
+    "id": 145,
+    "name": "Zapdos",
+    "locations": {
+      "red": ["Power Plant"],
+      "blue": ["Power Plant"],
+      "yellow": ["Power Plant"]
+    }
+  },
+  {
+    "id": 146,
+    "name": "Moltres",
+    "locations": {
+      "red": ["Victory Road"],
+      "blue": ["Victory Road"],
+      "yellow": ["Victory Road"]
+    }
+  },
+  {
+    "id": 147,
+    "name": "Dratini",
+    "locations": {
+      "red": ["Safari Zone"],
+      "blue": ["Safari Zone"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 148,
+    "name": "Dragonair",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Safari Zone"]
+    }
+  },
+  {
+    "id": 149,
+    "name": "Dragonite",
+    "locations": {
+      "red": ["Evolution"],
+      "blue": ["Evolution"],
+      "yellow": ["Evolution"]
+    }
+  },
+  {
+    "id": 150,
+    "name": "Mewtwo",
+    "locations": {
+      "red": ["Cerulean Cave"],
+      "blue": ["Cerulean Cave"],
+      "yellow": ["Cerulean Cave"]
+    }
+  },
+  {
+    "id": 151,
+    "name": "Mew",
+    "locations": {
+      "red": ["Gift/Event"],
+      "blue": ["Gift/Event"],
+      "yellow": ["Gift/Event"]
+    }
+  }
+]

@@ -1,0 +1,81 @@
+/* --- BASE SETUP --- */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Lexend", sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  background-attachment: fixed;
+  color: white;
+}
+
+/* --- THE GLASS BOX --- */
+.main-container {
+  width: 95%;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* --- THE ROW SETTINGS (This makes them rows!) --- */
+#pokemon-list {
+  display: flex !important;
+  flex-direction: column !important; /* Stacks the Location Groups */
+  width: 100%;
+}
+
+.poke-grid-row {
+  display: flex !important;
+  flex-direction: row !important; /* Forces Pokémon side-by-side */
+  flex-wrap: wrap !important;
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+/* --- THE CARD --- */
+.poke-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  width: 110px;
+  padding: 15px 5px;
+  box-sizing: border-box;
+}
+
+.location-group-header {
+  width: 100%;
+  margin: 20px 0 10px 0;
+  font-size: 1.4rem;
+  color: #fff;
+  border-left: 4px solid #a855f7;
+  padding-left: 10px;
+}
+
+/* --- IMAGES & TEXT --- */
+.poke-sprite {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+.poke-name {
+  font-size: 0.75rem;
+  text-align: center;
+  margin: 8px 0 0 0;
+  color: #d1a3ff;
+  font-weight: bold;
+}
+
+input[type="checkbox"] {
+  accent-color: #a855f7;
+  transform: scale(1.2);
+}
